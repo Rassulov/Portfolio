@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta charset="UTF-8">
 <style>
 img {
   max-width: 100%;
@@ -24,7 +25,6 @@ img {
 
 @media(max-width:960px){
     .hero-inner{grid-template-columns:1fr}
-    .hero-photo-wrap{display:none}
     .contact-grid{grid-template-columns:1fr}
     .proj-grid,.rec-grid,.ach-grid{grid-template-columns:1fr 1fr}
     .sk-grid{grid-template-columns:1fr 1fr}
@@ -34,7 +34,7 @@ img {
 @media(max-width:580px){
     section{padding:3rem 1.25rem}
     .hero{padding:70px 1.25rem 2.5rem}
-    .hero-photo-wrap{display:none!important}
+    
     .hero-inner{text-align:left}
 .hero-tag{font-size:9px;letter-spacing:2px}
 .hero-name{font-size:78px!important;line-height:1}
@@ -79,12 +79,12 @@ img {
 }
 .hero-inner{position:relative;z-index:1}
 </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q64CTVL4KE"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Q64CTVL4KE');</script>
-<meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sanzhar Rassulov</title>
-<meta property="og:title" content="Sanzhar Rassulov — Economics &amp; Data Analysis">
-<meta property="og:description" content="MSc candidate at Paris 1 Panthéon-Sorbonne. International Trade, Econometrics, Strategy Consulting.">
+<title>Sanzhar Rassulov | Business Valuation Analyst</title>
+<meta name="description" content="Business Valuation Analyst at EY-Parthenon, Astana. MSc graduate of Paris 1 Panthéon-Sorbonne.">
+<meta property="og:title" content="Sanzhar Rassulov | Business Valuation Analyst">
+<meta property="og:description" content="Business Valuation Analyst at EY-Parthenon, Astana. MSc graduate of Paris 1 Panthéon-Sorbonne.">
 <meta property="og:image" content="https://rassulov.github.io/Portfolio/Logo_R.png">
 <meta property="og:url" content="https://rassulov.github.io/Portfolio/">
 <meta property="og:type" content="website">
@@ -93,7 +93,7 @@ img {
 <meta name="linkedin:owner" content="sanzhar-rassulov">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Sanzhar Rassulov">
-<meta name="twitter:description" content="MSc candidate at Paris 1 Panthéon-Sorbonne. International Trade, Econometrics, Strategy Consulting.">
+<meta name="twitter:description" content="Business Valuation Analyst at EY-Parthenon, Astana. MSc graduate of Paris 1 Panthéon-Sorbonne.">
 <meta name="twitter:image" content="https://rassulov.github.io/Portfolio/Logo_R.png">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="Logo_R.png">
@@ -170,7 +170,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(11,31,58,0.9
 .btn-o{background:transparent;color:var(--navy);padding:11px 26px;border:1px solid rgba(11,31,58,0.25);border-radius:3px;font-size:13px;cursor:pointer;text-decoration:none;font-family:var(--fb);transition:all 0.2s;display:inline-block}
 .btn-o:hover{border-color:var(--mal);color:var(--mal)}
 .hero-photo-wrap{display:flex;justify-content:center}
-  @media(max-width:580px){.hero-photo-wrap{display:none!important}}
 .hero-photo{width:100%;max-height:80vh;border-radius:6px;overflow:hidden;border:1px solid var(--border);box-shadow:0 12px 40px rgba(11,31,58,0.12)}
 .hero-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 20%}
 section{padding:5.5rem 2rem}
@@ -268,9 +267,9 @@ section{padding:5.5rem 2rem}
 .ach-icon.red{background:rgba(139,26,46,0.08)}.ach-icon.mal{background:rgba(46,125,94,0.08)}.ach-icon.navy{background:rgba(11,31,58,0.08)}
 .ach-title{font-family:var(--fd);font-size:15px;color:var(--navy);margin-bottom:3px}
 .ach-sub{font-size:12px;color:var(--gray);line-height:1.5}
-.recommendations{background:var(--white)}
+.recommendations{background:var(--off)}
 .rec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
-.rec-card{background:var(--off);border:1px solid var(--border);border-radius:5px;padding:1.5rem}
+.rec-card{background:var(--white);border:1px solid var(--border);border-radius:5px;padding:1.5rem}
 .rec-name{font-family:var(--fd);font-size:17px;color:var(--navy);margin-bottom:3px}
 .rec-title{font-size:12px;color:var(--mal);margin-bottom:4px}
 .rec-inst{font-size:11.5px;color:var(--gray);margin-bottom:1rem}
@@ -337,6 +336,19 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
 .lang-hover-flag .lang-flag-img{width:100%;height:100%;object-fit:cover;border-radius:3px}
 .lang-card-hover:hover .lang-default{opacity:0}
 .lang-card-hover:hover .lang-hover-flag{opacity:1}
+.role-list{margin-top:0.25rem}
+.role{position:relative;padding:0 0 1.1rem 1.4rem}
+.role::before{content:'';position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:50%;background:var(--mal)}
+.role:not(:last-child)::after{content:'';position:absolute;left:4px;top:20px;bottom:-5px;width:1px;background:#bdb7ac}
+.role:last-child{padding-bottom:0}
+.role-title{font-size:15px;font-weight:500;color:var(--text)}
+.role-note{font-size:13.5px;color:#555;margin-top:4px;line-height:1.6}
+@media(max-width:960px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-photo{max-width:420px;max-height:none;aspect-ratio:4/5}
+  .exp-details.open{max-height:1200px}
+}
+@media(max-width:580px){.map-container{padding:0.5rem}#globe-container{height:260px}}
 </style>
 </head>
 <body>
@@ -375,12 +387,10 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
   <div class="hero-line"></div>
   <div class="hero-inner">
     <div>
-      <p class="hero-tag" data-en="International Trade · Finance · Strategy" data-ru="Международная торговля · Финансы · Стратегия">International Trade · Financial Data · Strategy</p>
       <h1 class="hero-name" data-en="Sanzhar Rassulov" data-ru="Санжар Расулов">Sanzhar Rassulov</h1>
-      <p class="hero-sub" data-en="Master's candidate at Paris 1 Panthéon-Sorbonne · Business Valuation Intern at EY-Parthenon." data-ru="Магистрант Университета Париж 1 Пантеон-Сорбонна · Стажёр Business Valuation в EY-Parthenon.">Master's candidate at Paris 1 Panthéon-Sorbonne · Business Valuation Intern at EY-Parthenon.</p>
+      <p class="hero-sub" data-en="Business Valuation Analyst at EY-Parthenon · MSc graduate of Paris 1 Panthéon-Sorbonne." data-ru="Аналитик Business Valuation в EY-Parthenon · Выпускник магистратуры Университета Париж 1 Пантеон-Сорбонна.">Business Valuation Analyst at EY-Parthenon · MSc graduate of Paris 1 Panthéon-Sorbonne.</p>
       <div class="hero-btns">
         <a href="#contact" class="btn-p" data-en="Get In Touch" data-ru="Связаться">Get In Touch</a>
-        <a href="#projects" class="btn-o" data-en="View Projects" data-ru="Мои проекты">View Projects</a>
       </div>
     </div>
     <div class="hero-photo-wrap">
@@ -397,8 +407,9 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
     <h2 class="st" data-en="About Me" data-ru="Обо мне">About Me</h2>
     <div class="div"></div>
     <div class="about-text">
-  <p data-en="Master's candidate in International Economics &amp; Environment at Paris 1 Panthéon-Sorbonne, trained in econometrics, applied macroeconomics, and data-driven economic analysis. I am currently completing an internship in the Business Valuation team at EY-Parthenon (Strategy and Transactions) in Astana, applying quantitative methods to cross-border valuation and M&amp;A analysis. My work focuses on identifying causal relationships in complex economic systems and translating large-scale datasets into structured, decision-relevant insights." data-ru="Магистрант программы «Международная экономика и окружающая среда» в Университете Париж 1 Пантеон-Сорбонна. Специализируюсь на эконометрике, прикладной экономике и количественном анализе данных. В настоящее время прохожу стажировку в команде Business Valuation в EY-Parthenon (Strategy and Transactions) в Астане, применяя количественные методы к трансграничной оценке компаний и анализу сделок M&amp;A. В своих исследованиях выявляю причинно-следственные связи в экономических системах и перевожу большие массивы данных в чёткие, практически применимые выводы.">Master's candidate in International Economics &amp; Environment at Paris 1 Panthéon-Sorbonne, trained in econometrics, applied macroeconomics, and data-driven economic analysis. I am currently completing an internship in the Business Valuation team at EY-Parthenon (Strategy and Transactions) in Astana, applying quantitative methods to cross-border valuation and M&amp;A analysis. My work focuses on identifying causal relationships in complex economic systems and translating large-scale datasets into structured, decision-relevant insights.</p>
-  <p data-en="I also approach cross-border strategy and sustainability-related policy problems through structured analytical frameworks, integrating market dynamics, regulatory constraints, and operational considerations. My focus is on producing clear, evidence-based reasoning in ambiguous, data-intensive environments to support strategic decision-making." data-ru="Также работаю над задачами международной стратегии и политики в области устойчивого развития — анализирую рыночную динамику, регуляторную среду и операционные ограничения. Умею выстраивать чёткую аргументацию в условиях неопределённости и больших объёмов данных для поддержки стратегических решений.">I also approach cross-border strategy and sustainability-related policy problems through structured analytical frameworks, integrating market dynamics, regulatory constraints, and operational considerations. My focus is on producing clear, evidence-based reasoning in ambiguous, data-intensive environments to support strategic decision-making.</p>
+      <p data-en="I am a Business Valuation Analyst at EY-Parthenon (Strategy and Transactions) in Astana. I joined the team as an intern in August 2026 and became a full-time analyst in November." data-ru="Я аналитик команды Business Valuation в EY-Parthenon (Strategy and Transactions) в Астане. Пришёл в команду стажёром в августе 2026 года, а в ноябре перешёл на полную ставку.">I am a Business Valuation Analyst at EY-Parthenon (Strategy and Transactions) in Astana. I joined the team as an intern in August 2026 and became a full-time analyst in November.</p>
+      <p data-en="My work is to find out what a company is worth. I have worked with the asset, income and market approaches on engagements in Central Asia: reviewing balance sheets, calculating the cost of capital, comparing companies through multiples and studying the industries they operate in. I also work directly with client management to collect and check the information behind a valuation." data-ru="Моя работа — определить, сколько стоит компания. На проектах в Центральной Азии я работал с затратным, доходным и сравнительным подходами: анализировал балансы, рассчитывал стоимость капитала, сравнивал компании по мультипликаторам и изучал их отрасли. Я также напрямую общаюсь с руководством клиентов, чтобы собрать и проверить данные для оценки.">My work is to find out what a company is worth. I have worked with the asset, income and market approaches on engagements in Central Asia: reviewing balance sheets, calculating the cost of capital, comparing companies through multiples and studying the industries they operate in. I also work directly with client management to collect and check the information behind a valuation.</p>
+      <p data-en="I hold a Master&#x27;s degree in International Economics &amp; Environment from Paris 1 Panthéon-Sorbonne and a Bachelor&#x27;s degree from the University of Cassino in Italy. I have also studied in Madrid and completed an internship in Lisbon with a US start-up. My academic research covered the effect of Brexit on trade and foreign direct investment in Kazakhstan." data-ru="Я окончил магистратуру «Международная экономика и окружающая среда» в Университете Париж 1 Пантеон-Сорбонна и бакалавриат Университета Кассино в Италии. Также учился в Мадриде и проходил стажировку в Лиссабоне в американском стартапе. Мои исследования посвящены влиянию Брексита на торговлю и прямым иностранным инвестициям в Казахстан.">I hold a Master&#x27;s degree in International Economics &amp; Environment from Paris 1 Panthéon-Sorbonne and a Bachelor&#x27;s degree from the University of Cassino in Italy. I have also studied in Madrid and completed an internship in Lisbon with a US start-up. My academic research covered the effect of Brexit on trade and foreign direct investment in Kazakhstan.</p>
     </div>
   </div>
 </section>
@@ -406,7 +417,7 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
 <!-- MAP - UNCHANGED -->
 <div class="map-section">
   <div class="map-wrap">
-    <p style="font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--mal2);margin-bottom:0.5rem">My Journey</p>
+    <p style="font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--mal2);margin-bottom:0.5rem" data-en="My Journey" data-ru="Мой путь">My Journey</p>
     <p class="map-title" data-en="Geography" data-ru="География">Geography</p>
     <div class="map-container">
       <div id="globe-container"></div>
@@ -417,8 +428,8 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
   <div class="map-pin"><div class="pin-dot it"></div><div><div class="pin-label" data-en="🇮🇹 Italy" data-ru="🇮🇹 Италия">🇮🇹 Italy</div><div class="pin-sub" data-en="BSc · 2021–2024" data-ru="Бакалавриат · 2021–2024">BSc · 2021–2024</div></div></div>
   <div class="map-pin"><div class="pin-dot es"></div><div><div class="pin-label" data-en="🇪🇸 Spain" data-ru="🇪🇸 Испания">🇪🇸 Spain</div><div class="pin-sub" data-en="Erasmus · 2023" data-ru="Эрасмус · 2023">Erasmus · 2023</div></div></div>
   <div class="map-pin"><div class="pin-dot pt"></div><div><div class="pin-label" data-en="🇵🇹 Portugal" data-ru="🇵🇹 Португалия">🇵🇹 Portugal</div><div class="pin-sub" data-en="Internship · 2023–24" data-ru="Стажировка · 2023–24">Internship · 2023–24</div></div></div>
-  <div class="map-pin"><div class="pin-dot fr"></div><div><div class="pin-label" data-en="🇫🇷 France" data-ru="🇫🇷 Франция">🇫🇷 France</div><div class="pin-sub" data-en="MSc · 2024–2026" data-ru="Магистратура · 2024–2026.">MSc · 2024–2026</div></div></div>
-  <div class="map-pin"><div class="pin-dot kz2"></div><div><div class="pin-label" data-en="🇰🇿 Kazakhstan" data-ru="🇰🇿 Казахстан">🇰🇿 Kazakhstan</div><div class="pin-sub" data-en="Internship (EY) · 2026" data-ru="Стажировка (EY) · 2026">Internship (EY) · 2026</div></div></div>
+  <div class="map-pin"><div class="pin-dot fr"></div><div><div class="pin-label" data-en="🇫🇷 France" data-ru="🇫🇷 Франция">🇫🇷 France</div><div class="pin-sub" data-en="MSc · 2024–2026" data-ru="Магистратура · 2024–2026">MSc · 2024–2026</div></div></div>
+  <div class="map-pin"><div class="pin-dot kz2"></div><div><div class="pin-label" data-en="🇰🇿 Kazakhstan" data-ru="🇰🇿 Казахстан">🇰🇿 Kazakhstan</div><div class="pin-sub" data-en="EY Business Valuation · 2026–Present" data-ru="EY Business Valuation · 2026 – н.в.">EY Business Valuation · 2026–Present</div></div></div>
     </div>
   </div>
 </div>
@@ -460,7 +471,6 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
     <p class="edu-deg" data-en="BSc Economics &amp; Business" data-ru="Бакалавриат — Экономика и бизнес">BSc Economics &amp; Business</p>
     <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px">
       <button class="doc-btn" onclick="openPdf('Diploma — Cassino','Diploma_Cassino.pdf')" data-en="🎓 Diploma" data-ru="🎓 Диплом">🎓 Diploma</button>
-      <button class="doc-btn" onclick="openPdf('Transcript — Cassino','Diploma_Supplement_IT_EN.pdf')" data-en="📄 Transcript" data-ru="📄 Транскрипт">📄 Transcript</button>
     </div>
   </div>
   <div class="edu-logo-wrap"><img src="cassino.jpg" class="edu-logo"></div>
@@ -479,18 +489,8 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
   <div class="edu-logo-wrap"><img src="sdu.jpg" class="edu-logo"></div>
 </div>
 
-<div class="edu-item">
-  <p class="edu-year">2009 – 2020</p>
-  <div class="edu-right">
-    <p class="edu-uni-name" data-en="School-Gymnasium №1, A.S. Pushkin" data-ru="Школа-гимназия №1 им. А.С. Пушкина">School-Gymnasium №1, A.S. Pushkin</p>
-    <p class="edu-location" data-en="Shymkent, Kazakhstan" data-ru="Шымкент, Казахстан">Shymkent, Kazakhstan</p>
-    <p class="edu-deg" data-en="Secondary Education" data-ru="Среднее образование">Secondary Education</p>
-    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px">
-      <button class="doc-btn" onclick="openPdf('High School Diploma','Diploma_School.pdf')" data-en="🎓 Diploma" data-ru="🎓 Диплом">🎓 Diploma</button>
     </div>
   </div>
-  <div class="edu-logo-wrap"><img src="school.jpg" class="edu-logo"></div>
-</div>
 </section>
 <!-- EXPERIENCE -->
 <section class="experience" id="experience">
@@ -500,23 +500,29 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
     <div class="div"></div>
     <div class="exp-card">
   <div class="exp-logo-bg"><img src="ey.jpg" alt="EY"></div>
-  <div style="position:relative;z-index:1;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:0.5rem">
-    <div style="display:flex;align-items:flex-start;gap:1rem">
-      <div>
-        <h3 class="exp-role" data-en="Business Valuation Intern" data-ru="Стажёр отдела оценки бизнеса">Business Valuation Intern</h3>
-        <p class="exp-company" data-en="EY (Ernst &amp; Young) · EY-Parthenon — Strategy and Transactions · Astana, Kazakhstan" data-ru="EY (Ernst &amp; Young) · EY-Parthenon — Strategy and Transactions · Астана, Казахстан">EY (Ernst &amp; Young) · EY-Parthenon — Strategy and Transactions · Astana, Kazakhstan</p>
-        <span class="exp-period" style="margin-top:4px;display:inline-block" data-en="August 2026 – Present" data-ru="Август 2026 – Сегодня ">August 2026 – Present </span>
+  <div style="position:relative;z-index:1">
+    <h3 class="exp-role">EY-Parthenon</h3>
+    <p class="exp-company" data-en="EY (Ernst &amp; Young) · Strategy and Transactions · Business Valuation · Astana, Kazakhstan" data-ru="EY (Ernst &amp; Young) · Strategy and Transactions · Business Valuation · Астана, Казахстан">EY (Ernst &amp; Young) · Strategy and Transactions · Business Valuation · Astana, Kazakhstan</p>
+    <div class="role-list">
+      <div class="role">
+        <h4 class="role-title" data-en="Business Valuation Analyst" data-ru="Аналитик отдела оценки бизнеса">Business Valuation Analyst</h4>
+        <span class="exp-period" data-en="November 2026 – Present" data-ru="Ноябрь 2026 – настоящее время">November 2026 – Present</span>
+        <p class="role-note" data-en="Full-time position in the same team after the internship." data-ru="Постоянная позиция в той же команде после стажировки.">Full-time position in the same team after the internship.</p>
+      </div>
+      <div class="role">
+        <h4 class="role-title" data-en="Business Valuation Intern" data-ru="Стажёр отдела оценки бизнеса">Business Valuation Intern</h4>
+        <span class="exp-period" data-en="August 2026 – November 2026" data-ru="Август 2026 – Ноябрь 2026">August 2026 – November 2026</span>
       </div>
     </div>
   </div>
-  <button class="exp-toggle-btn" id="expToggleBtn2" onclick="toggleExpDetails2()">More details ↓</button>
-  <div class="exp-details" id="expDetails2" style="position:relative;z-index:5;background:var(--off);margin-top:1rem;padding:1.25rem;border-radius:4px;border:1px solid var(--border)">
+  <button class="exp-toggle-btn" onclick="toggleExp(this)" data-en="More details ↓" data-ru="Подробнее ↓">More details ↓</button>
+  <div class="exp-details" style="position:relative;z-index:5;background:var(--off);border-radius:4px">
     <ul class="exp-list">
-      <li data-en="Contributing to the valuation of companies and financial assets operating in international and cross-border contexts within the Business Valuation team, part of EY-Parthenon Strategy and Transactions." data-ru="Участвую в оценке компаний и финансовых активов, работающих в международном и трансграничном контексте, в составе команды Business Valuation в рамках EY-Parthenon Strategy and Transactions.">Contributing to the valuation of companies and financial assets operating in international and cross-border contexts within the Business Valuation team, part of EY-Parthenon Strategy and Transactions.</li>
-      <li data-en="Supporting valuations of companies using discounted cash flow (DCF) analysis, international trading comparables and cross-border precedent transaction multiples." data-ru="Провожу оценку компаний с использованием метода дисконтированных денежных потоков (DCF), международных торговых мультипликаторов и трансграничных прецедентных сделок.">Supporting valuations of companies using discounted cash flow (DCF) analysis, international trading comparables and cross-border precedent transaction multiples.</li>
-      <li data-en="Analyzing international market data, industry trends and macroeconomic indicators relevant to companies operating across multiple countries." data-ru="Анализирую международные рыночные данные, отраслевые тенденции и макроэкономические показатели для компаний, работающих в нескольких странах.">Analyzing international market data, industry trends and macroeconomic indicators relevant to companies operating across multiple countries.</li>
-      <li data-en="Preparing financial models and valuation working papers under senior team supervision, in the context of cross-border M&amp;A and international transactions." data-ru="Готовлю финансовые модели и рабочие материалы по оценке под руководством старших членов команды в рамках трансграничных M&amp;A и международных сделок.">Preparing financial models and valuation working papers under senior team supervision, in the context of cross-border M&amp;A and international transactions.</li>
-      <li data-en="Drafting sections of valuation reports for international clients and participating in due diligence engagements involving multinational companies." data-ru="Составляю разделы отчётов об оценке для международных клиентов и участвую в due diligence по международным компаниям.">Drafting sections of valuation reports for international clients and participating in due diligence engagements involving multinational companies.</li>
+      <li data-en="Worked on the valuation of a group of companies with the adjusted net asset method: reviewed each balance sheet and adjusted receivables, payables and advances." data-ru="Участвовал в оценке группы компаний методом скорректированных чистых активов: анализировал баланс каждой компании, корректировал дебиторскую и кредиторскую задолженность и авансы.">Worked on the valuation of a group of companies with the adjusted net asset method: reviewed each balance sheet and adjusted receivables, payables and advances.</li>
+      <li data-en="Acted as the link between the EY team and client companies: requested and checked documents, reconciled balances with their breakdowns and spoke directly with directors, CFOs and accountants." data-ru="Был связующим звеном между командой EY и компаниями клиента: запрашивал и проверял документы, сверял остатки с расшифровками, напрямую общался с директорами, финансовыми директорами и бухгалтерами.">Acted as the link between the EY team and client companies: requested and checked documents, reconciled balances with their breakdowns and spoke directly with directors, CFOs and accountants.</li>
+      <li data-en="Calculated the WACC and prepared the macroeconomic, industry and tax data for a DCF valuation." data-ru="Рассчитал WACC и подготовил макроэкономические, отраслевые и налоговые данные для оценки методом DCF.">Calculated the WACC and prepared the macroeconomic, industry and tax data for a DCF valuation.</li>
+      <li data-en="Checked valuations made by external appraisers during an audit review, using trading multiples from S&amp;P Capital IQ and recalculations." data-ru="В рамках аудиторской проверки проверял оценки внешних оценщиков с помощью биржевых мультипликаторов из S&amp;P Capital IQ и пересчётов.">Checked valuations made by external appraisers during an audit review, using trading multiples from S&amp;P Capital IQ and recalculations.</li>
+      <li data-en="Studied past privatisations and listings of state-owned companies and presented conclusions and recommendations to the partner." data-ru="Изучил прошлые приватизации и листинги государственных компаний и представил выводы и рекомендации партнёру.">Studied past privatisations and listings of state-owned companies and presented conclusions and recommendations to the partner.</li>
     </ul>
   </div>
 </div>
@@ -532,8 +538,8 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
       </div>
     </div>
   </div>
-  <button class="exp-toggle-btn" id="expToggleBtn" onclick="toggleExpDetails()">More details ↓</button>
-  <div class="exp-details" id="expDetails" style="position:relative;z-index:5;background:var(--off);margin-top:1rem;padding:1.25rem;border-radius:4px;border:1px solid var(--border)">
+  <button class="exp-toggle-btn" onclick="toggleExp(this)" data-en="More details ↓" data-ru="Подробнее ↓">More details ↓</button>
+  <div class="exp-details" style="position:relative;z-index:5;background:var(--off);border-radius:4px">
     <ul class="exp-list">
       <li data-en="Mandated by the CEO to manage the migration of 1,700+ investor profiles across platforms; coordinated data transfer, resolved inconsistencies, and ensured data integrity throughout the process." data-ru="По поручению генерального директора руководил переносом более 1700 профилей инвесторов между платформами — координировал передачу данных, устранял расхождения и обеспечивал их целостность на всех этапах.">Mandated by the CEO to manage the migration of 1,700+ investor profiles across platforms; coordinated data transfer, resolved inconsistencies, and ensured data integrity throughout the process.</li>
       <li data-en="Managed ongoing investor data operations: processed incoming requests, segmented investors by type (Angel, VC, etc.) and geography, and maintained structured, up-to-date documentation." data-ru="Вёл текущую работу с базой инвесторов: обрабатывал входящие запросы, сегментировал инвесторов по типу (Angel, VC и др.) и географии, поддерживал актуальность документации.">Managed ongoing investor data operations: processed incoming requests, segmented investors by type (Angel, VC, etc.) and geography, and maintained structured, up-to-date documentation.</li>
@@ -542,7 +548,7 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
       <li data-en="Coordinated and supervised intern teams, overseeing daily performance and leading onboarding and training of new staff." data-ru="Координировал работу команды стажёров, контролировал выполнение задач и самостоятельно проводил обучение новых сотрудников.">Coordinated and supervised intern teams, overseeing daily performance and leading onboarding and training of new staff.</li>
     </ul>
     <div style="margin-top:1rem">
-      <button class="doc-btn" onclick="openPdf('Internship Certificate — NDB Technology','Internship_NDB.pdf')" data-en="📄 View Internship Certificate" data-ru="📄 Справка о стажировке">📄 View Internship Certificate</button>
+      <button class="doc-btn" onclick="openPdf('Letter of Acceptance — NDB Technology','Internship_NDB.pdf')" data-en="📄 Letter of Acceptance" data-ru="📄 Письмо о приёме на стажировку">📄 Letter of Acceptance</button>
     </div>
   </div>
 </div>
@@ -560,12 +566,13 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
           <div class="proj-flag-bg" style="background-image:url('flag_uk.jpg')"></div>
           <div class="proj-front-content">
             <h3 class="proj-front-title" data-en="Brexit Trade Impact Analysis" data-ru="Влияние Брексита на торговлю">Brexit Trade Impact Analysis</h3>
-            <span class="proj-front-badge" data-en="Econometrics · MSc Thesis" data-ru="Эконометрика · Магистерская диссертация">Econometrics · MSc Thesis</span>
+            <span class="proj-front-badge" data-en="Econometrics · Master's Research Paper" data-ru="Эконометрика · Исследование в магистратуре">Econometrics · Master's Research Paper</span>
           </div>
         </div>
         <div class="proj-back">
           <h3 class="proj-back-title" data-en="Brexit Trade Impact Analysis" data-ru="Влияние Брексита на торговлю">Brexit Trade Impact Analysis</h3>
           <p class="proj-desc" data-en="DiD econometric model across 97 goods categories (UN Comtrade, 2012–2023) isolating the causal effect of Brexit from COVID-19 and the war in Ukraine. Validated through dual export/import estimation." data-ru="Эконометрическая модель разности разностей (DiD) по 97 товарным категориям (UN Comtrade, 2012–2023) — выделяет причинный эффект Брексита от влияния COVID-19 и войны в Украине. Верифицирована через двойную оценку экспорта и импорта.">DiD econometric model across 97 goods categories (UN Comtrade, 2012–2023) isolating the causal effect of Brexit from COVID-19 and the war in Ukraine. Validated through dual export/import estimation.</p>
+          <p class="proj-grade" data-en="Co-authored with Zeineddine Hussein, Peter McNamara, Antoine Volland &amp; Francky Ahouandjinou" data-ru="Совместно с Zeineddine Hussein, Peter McNamara, Antoine Volland и Francky Ahouandjinou">Co-authored with Zeineddine Hussein, Peter McNamara, Antoine Volland &amp; Francky Ahouandjinou</p>
           <p class="proj-grade" data-en="Supervised by Prof. Fontagné (CEPII) · Grade: 16/20" data-ru="Научный руководитель: проф. Фонтань (CEPII) · Оценка: 16/20">Supervised by Prof. Fontagné (CEPII) · Grade: 16/20</p>
           <div class="proj-tags"><span class="tag">R Studio</span><span class="tag">DiD Model</span><span class="tag">UN Comtrade</span><span class="tag">Econometrics</span></div>
           <div class="doc-group" style="margin-top:10px">
@@ -622,7 +629,7 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
         <div class="proj-back">
           <h3 class="proj-back-title" data-en="Economic Competitiveness of Switzerland" data-ru="Экономическая конкурентоспособность Швейцарии">Economic Competitiveness of Switzerland</h3>
           <p class="proj-desc" data-en="Multi-layered analysis of Switzerland's economic competitiveness (1990s–present): TFP, R&D intensity, patent density, trade statistics (World Bank WITS). Four competitive pillars: innovation, processing model, trade integration, structural policy." data-ru="Многоуровневый анализ конкурентоспособности швейцарской экономики (1990-е — н.в.): совокупная факторная производительность, интенсивность НИОКР, плотность патентов, торговая статистика (World Bank WITS). Четыре конкурентных столпа: инновации, перерабатывающая модель, торговая интеграция, структурная политика.">Multi-layered analysis of Switzerland&#39;s economic competitiveness (1990s–present): TFP, R&amp;D intensity, patent density, trade statistics (World Bank WITS). Four competitive pillars: innovation, processing model, trade integration, structural policy.</p>
-          <p class="proj-grade" data-en="Co-authored with Yavuz Erim &amp; Antoine Volland · Paris 1" data-ru="Совместно с Yavuz Erim и Antoinne Volland · Сорбонна ">Co-authored with Yavuz Erim &amp; Antoine Volland · Paris 1</p>
+          <p class="proj-grade" data-en="Co-authored with Yavuz Erim &amp; Antoine Volland · Paris 1" data-ru="Совместно с Yavuz Erim и Antoine Volland · Париж 1">Co-authored with Yavuz Erim &amp; Antoine Volland · Paris 1</p>
           <div class="proj-tags"><span class="tag">Macroeconomics</span><span class="tag">TFP</span><span class="tag">World Bank WITS</span><span class="tag">Policy</span></div>
           <div class="doc-group" style="margin-top:10px">
             <button class="doc-btn" onclick="openPdf('Swiss Economic Competitiveness','Switzerland.pdf')" data-en="📄 View Document" data-ru="📄 Открыть документ">📄 View Document</button>
@@ -641,30 +648,30 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
     <div class="div"></div>
     <div class="sk-grid">
       <div class="sk-cat">
-        <p class="sk-cat-title" data-en="Analytics &amp; Data" data-ru="Аналитика и данные">Analytics &amp; Data</p>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">R Studio</span></div>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">Excel</span></div>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">Power BI (DAX)</span></div>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">SQL</span></div>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">Econometrics</span></div>
-      </div>
-      <div class="sk-cat">
-        <p class="sk-cat-title" data-en="Business &amp; Strategy" data-ru="Бизнес и стратегия">Business &amp; Strategy</p>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name" data-en="Go-To-Market Strategy" data-ru="GTM-стратегия">Go-To-Market Strategy</span></div>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name" data-en="Trade Compliance" data-ru="Торговый комплаенс">Trade Compliance</span></div>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name" data-en="Risk Assessment" data-ru="Оценка рисков">Risk Assessment</span></div>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">Incoterms / FDI</span></div>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">KPI Reporting</span></div>
+        <p class="sk-cat-title" data-en="Valuation &amp; Finance" data-ru="Оценка и финансы">Valuation &amp; Finance</p>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">DCF &amp; WACC</span></div>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name" data-en="Adjusted Net Asset Method" data-ru="Метод скорректированных чистых активов">Adjusted Net Asset Method</span></div>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name" data-en="Market Multiples" data-ru="Рыночные мультипликаторы">Market Multiples</span></div>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name" data-en="Balance Sheet Analysis" data-ru="Анализ баланса">Balance Sheet Analysis</span></div>
         <div class="sk-item"><span class="sk-dot"></span><span class="sk-name" data-en="Financial Modelling" data-ru="Финансовое моделирование">Financial Modelling</span></div>
       </div>
       <div class="sk-cat">
+        <p class="sk-cat-title" data-en="Economics &amp; Research" data-ru="Экономика и исследования">Economics &amp; Research</p>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name" data-en="Macroeconomic &amp; Industry Analysis" data-ru="Макроэкономический и отраслевой анализ">Macroeconomic &amp; Industry Analysis</span></div>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name" data-en="Econometrics" data-ru="Эконометрика">Econometrics</span></div>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name" data-en="Country Risk" data-ru="Страновой риск">Country Risk</span></div>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name" data-en="International Trade &amp; FDI" data-ru="Международная торговля и ПИИ">International Trade &amp; FDI</span></div>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name" data-en="Market Entry Strategy" data-ru="Стратегия выхода на рынок">Market Entry Strategy</span></div>
+      </div>
+      <div class="sk-cat">
         <p class="sk-cat-title" data-en="Tools" data-ru="Инструменты">Tools</p>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">S&amp;P Capital IQ</span></div>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">Excel</span></div>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">PowerPoint</span></div>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">R</span></div>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">Power BI</span></div>
+        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">SQL</span></div>
         <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">LaTeX</span></div>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">QuickBooks</span></div>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">CRM Systems</span></div>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">Microsoft Office</span></div>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">Notion</span></div>
-        <div class="sk-item"><span class="sk-dot"></span><span class="sk-name">Canva</span></div>
       </div>
     </div>
    <div style="margin-top:3rem">
@@ -715,7 +722,7 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
       <div style="position:relative;z-index:1">
         <p class="tr-title">McKinsey Forward Program</p>
         <p class="tr-org">McKinsey &amp; Company · Jul 2025</p>
-        <button class="doc-btn" style="margin-top:8px" onclick="openPdf('McKinsey Forward Certificate','McKinsey_Certificate.pdf')">📄 Certificate</button>
+        <button class="doc-btn" style="margin-top:8px" onclick="openPdf('McKinsey Forward Certificate','McKinsey_Certificate.pdf')" data-en="📄 Certificate" data-ru="📄 Сертификат">📄 Certificate</button>
       </div>
       <div class="tr-logo-wrap"><img src="mckinsey.jpg" class="tr-logo"></div>
     </div>
@@ -723,52 +730,12 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
       <div style="position:relative;z-index:1">
         <p class="tr-title" data-en="Strategy Consulting Simulation" data-ru="Симуляция стратегического консалтинга">Strategy Consulting Simulation</p>
         <p class="tr-org">BCG · Forage · Jun 2025</p>
-        <button class="doc-btn" style="margin-top:8px" onclick="openPdf('BCG Certificate','BCG_Certificate.pdf')">📄 Certificate</button>
+        <button class="doc-btn" style="margin-top:8px" onclick="openPdf('BCG Certificate','BCG_Certificate.pdf')" data-en="📄 Certificate" data-ru="📄 Сертификат">📄 Certificate</button>
       </div>
       <div class="tr-logo-wrap"><img src="bcg.jpg" class="tr-logo"></div>
     </div>
   </div>
 </div>
-</section>
-<!-- ACHIEVEMENTS -->
-<section class="achievements" id="achievements">
-  <div class="si">
-    <p class="sl" data-en="Beyond Academia" data-ru="Вне учёбы">Beyond Academia</p>
-    <h2 class="st" data-en="Activities" data-ru="Внеучебная деятельность">Activities</h2>
-    <div class="div"></div>
-    <div class="ach-grid">
-      <div class="ach-card">
-        <div class="ach-icon" style="background:rgba(139,26,46,0.08);padding:4px">
-          <img src="boxing.jpg">
-        </div>
-        <div>
-          <p class="ach-title" data-en="Boxing" data-ru="Бокс">Boxing</p>
-          <p class="ach-sub" data-en="Regional competitions across multiple weight categories. Kazakhstan, 2015–2017." data-ru="Региональные соревнования в нескольких весовых категориях. Казахстан, 2015–2017.">Regional competitions across multiple weight categories. Kazakhstan, 2015–2017.</p>
-          <button class="doc-btn" style="margin-top:8px" onclick="openPdf('Sport Achievements','Sport_Achievements.pdf')" data-en="📄 View Certificates" data-ru="📄 Сертификаты">📄 View Certificates</button>
-        </div>
-      </div>
-      <div class="ach-card">
-        <div class="ach-icon" style="background:rgba(46,125,94,0.08);padding:4px">
-          <img src="Swimming.jpg">
-        </div>
-        <div>
-          <p class="ach-title" data-en="Swimming" data-ru="Плавание">Swimming</p>
-          <p class="ach-sub" data-en="1st place, 50m breaststroke. Kazakhstan Independence Day competition, Shymkent." data-ru="1-е место, 50м брасс. Соревнование ко Дню независимости, Шымкент.">1st place, 50m breaststroke. Kazakhstan Independence Day competition, Shymkent.</p>
-          <button class="doc-btn" style="margin-top:8px" onclick="openPdf('Swimming — 1st Place Certificate','Swimming_Certificate.pdf')" data-en="📄 View Certificate" data-ru="📄 Сертификат">📄 View Certificate</button>
-        </div>
-      </div>
-      <div class="ach-card">
-        <div class="ach-icon" style="background:rgba(11,31,58,0.08);padding:4px">
-          <img src="nis.jpg">
-        </div>
-        <div>
-          <p class="ach-title" data-en="Russian Language Olympiad" data-ru="Олимпиада по русскому языку">Russian Language Olympiad</p>
-          <p class="ach-sub" data-en="Participant at Nazarbayev Intellectual Schools (NIS), Shymkent." data-ru="Участник олимпиады в НИШ, Шымкент.">Participant at Nazarbayev Intellectual Schools (NIS), Shymkent.</p>
-          <button class="doc-btn" style="margin-top:8px" onclick="openPdf('Olympiad Certificate','Certificate_Russian.pdf')" data-en="📄 View Certificate" data-ru="📄 Сертификат">📄 View Certificate</button>
-        </div>
-      </div>
-    </div>
-  </div>
 </section>
 <!-- RECOMMENDATIONS -->
 <section class="recommendations" id="recommendations">
@@ -841,7 +808,7 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
   </div>
 </section>
 
-<footer><p>© 2026 Sanzhar Rassulov · Astana, Kazakhstan</p></footer>
+<footer><p data-en="© 2026 Sanzhar Rassulov · Astana, Kazakhstan" data-ru="© 2026 Санжар Расулов · Астана, Казахстан">© 2026 Sanzhar Rassulov · Astana, Kazakhstan</p></footer>
 
 <!-- PDF MODAL -->
 <div class="pdf-modal-overlay" id="pdfModal">
@@ -849,7 +816,7 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
     <div class="pdf-modal-header">
       <span class="pdf-modal-title" id="pdfModalTitle">Document</span>
       <div class="pdf-modal-actions">
-        <a class="pdf-modal-download" id="pdfModalDownload" href="#" download>↓ Download</a>
+        <a class="pdf-modal-download" id="pdfModalDownload" href="#" download data-en="↓ Download" data-ru="↓ Скачать">↓ Download</a>
         <button class="pdf-modal-close" onclick="closePdfModal()">✕</button>
       </div>
     </div>
@@ -879,7 +846,7 @@ tl.from('.hero-bg', {
     duration: 1.5, 
     ease: 'power2.inOut'
 })
-.from(['.hero-tag','.hero-name','.hero-sub','.hero-chips','.hero-btns'], {
+.from(['.hero-name','.hero-sub','.hero-btns'], {
     y: 30, opacity: 0, duration: 0.9, stagger: 0.12, ease: 'power2.out'
 }, "-=0.8")
 .from('.hero-photo', {
@@ -892,6 +859,7 @@ let lang='en';
   document.getElementById('langBtn').addEventListener('click',function(){
   lang=lang==='en'?'ru':'en';
   this.textContent=lang==='en'?'RU':'EN';
+  document.documentElement.lang=lang;
   document.querySelectorAll('[data-en]').forEach(el=>{
     const v=el.getAttribute('data-'+lang);
     if(v)el.textContent=v;
@@ -940,19 +908,11 @@ function closePdfModal(){
 }
 document.getElementById('pdfModal').addEventListener('click',function(e){if(e.target===this)closePdfModal();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closePdfModal();});
-function toggleExpDetails(){
-  const details=document.getElementById('expDetails');
-  const btn=document.getElementById('expToggleBtn');
-  const isOpen=details.classList.contains('open');
-  details.classList.toggle('open');
-  btn.textContent=isOpen?'More details ↓':'Hide ↑';
-}
-function toggleExpDetails2(){
-  const details=document.getElementById('expDetails2');
-  const btn=document.getElementById('expToggleBtn2');
-  const isOpen=details.classList.contains('open');
-  details.classList.toggle('open');
-  btn.textContent=isOpen?'More details ↓':'Hide ↑';
+function toggleExp(btn){
+  const open=btn.parentElement.querySelector('.exp-details').classList.toggle('open');
+  btn.dataset.en=open?'Hide ↑':'More details ↓';
+  btn.dataset.ru=open?'Скрыть ↑':'Подробнее ↓';
+  btn.textContent=btn.dataset[lang];
 }
 // CONTACT FORM
 document.getElementById('contactForm').addEventListener('submit',async function(e){
@@ -962,29 +922,29 @@ document.getElementById('contactForm').addEventListener('submit',async function(
   btn.textContent='...';btn.disabled=true;
   try{
     const res=await fetch(this.action,{method:'POST',body:new FormData(this),headers:{'Accept':'application/json'}});
-    if(res.ok){status.style.display='block';status.style.color='var(--mal)';status.textContent='✓ Message sent! I will get back to you soon.';this.reset();}
+    if(res.ok){status.style.display='block';status.style.color='var(--mal)';status.textContent=lang==='ru'?'✓ Сообщение отправлено! Скоро отвечу.':'✓ Message sent! I will get back to you soon.';this.reset();}
     else throw new Error();
-  }catch{status.style.display='block';status.style.color='var(--red)';status.textContent='✗ Something went wrong. Email: sanzhar.rassulov@gmail.com';}
-  btn.textContent='Send Message';btn.disabled=false;
+  }catch{status.style.display='block';status.style.color='var(--red)';status.textContent=(lang==='ru'?'✗ Не получилось отправить. Email: ':'✗ Something went wrong. Email: ')+'sanzhar.rassulov@gmail.com';}
+  btn.textContent=btn.dataset[lang];btn.disabled=false;
 });
 
 // MAP
 const countries5={
-  kz:{name:'Kazakhstan',info:'Origin · School-Gymnasium №1, Shymkent (2009–2020)/ EY internship',coords:[66.9,48.0],color:'#C9A84C'},
-  it:{name:'Italy',info:'BSc Economics & Business · University of Cassino (2021–2024)',coords:[12.5,41.9],color:'#2E7D5E'},
-  es:{name:'Spain',info:'Erasmus · Universidad Complutense de Madrid (2023)',coords:[-3.7,40.4],color:'#8B1A2E'},
-  pt:{name:'Portugal',info:'Financial Analyst Intern · NDB Inc. · Lisbon (2023–2024)',coords:[-8.2,39.4],color:'#5B8DD9'},
-  fr:{name:'France',info:'MSc International Trade · Paris 1 Panthéon-Sorbonne (2024–2026)',coords:[2.35,48.85],color:'rgba(255,255,255,0.85)'},
+  kz:{name:'Kazakhstan',ru:'Казахстан',info:'Origin · EY Business Valuation, Astana (2026–Present)',infoRu:'Родина · EY Business Valuation, Астана (2026 – н.в.)',coords:[66.9,48.0],color:'#C9A84C'},
+  it:{name:'Italy',ru:'Италия',info:'BSc Economics & Business · University of Cassino (2021–2024)',infoRu:'Бакалавриат · Университет Кассино (2021–2024)',coords:[12.5,41.9],color:'#2E7D5E'},
+  es:{name:'Spain',ru:'Испания',info:'Erasmus · Universidad Complutense de Madrid (2023)',infoRu:'Эразмус · Университет Комплутенсе, Мадрид (2023)',coords:[-3.7,40.4],color:'#8B1A2E'},
+  pt:{name:'Portugal',ru:'Португалия',info:'Financial Analyst Intern · NDB Technology · Lisbon (2023–2024)',infoRu:'Стажёр-финансовый аналитик · NDB Technology · Лиссабон (2023–2024)',coords:[-8.2,39.4],color:'#5B8DD9'},
+  fr:{name:'France',ru:'Франция',info:'MSc International Economics & Environment · Paris 1 Panthéon-Sorbonne (2024–2026)',infoRu:'Магистратура · Париж 1 Пантеон-Сорбонна (2024–2026)',coords:[2.35,48.85],color:'rgba(255,255,255,0.85)'},
 };
-const labelOffsets={kz:[10,-12],it:[10,-12],es:[10,-12],pt:[-80,-12],fr:[10,-12],kz2:[10,12]};
+const labelOffsets={kz:[10,-12],it:[10,-12],es:[4,20],pt:[-66,-12],fr:[10,-12]};
 
 async function initMap(){
   const container=document.getElementById('globe-container');
   if(!container)return;
-  const W=container.clientWidth,H=400;
+  const W=container.clientWidth,H=container.clientHeight;
   const svg=d3.select('#globe-container').append('svg').attr('width',W).attr('height',H).style('display','block');
   svg.append('rect').attr('width',W).attr('height',H).attr('fill','#0d2137');
-  const projection=d3.geoNaturalEarth1().scale(W/4.0).center([18,50]).translate([W/2,H/2]);
+  const projection=d3.geoNaturalEarth1().scale(W<600?W/2:W/4.0).center(W<600?[30,47]:[18,50]).translate([W/2,H/2]);
   const path=d3.geoPath().projection(projection);
   const tooltip=document.getElementById('map-tooltip');
   try{
@@ -998,10 +958,10 @@ async function initMap(){
       svg.append('circle').attr('cx',x).attr('cy',y).attr('r',12).attr('fill','none').attr('stroke',data.color).attr('stroke-width',1).attr('opacity',0.25);
       const dot=svg.append('circle').attr('cx',x).attr('cy',y).attr('r',5).attr('fill',data.color).attr('stroke','white').attr('stroke-width',1.5).style('cursor','pointer');
       const[ox,oy]=labelOffsets[key]||[10,-12];
-      svg.append('text').attr('x',x+ox).attr('y',y+oy).attr('fill','white').attr('font-size','11px').attr('font-family',"'DM Sans',sans-serif").attr('opacity',0.8).text(data.name);
+      svg.append('text').attr('x',x+ox).attr('y',y+oy).attr('fill','white').attr('font-size','11px').attr('font-family',"'DM Sans',sans-serif").attr('opacity',0.8).attr('data-en',data.name).attr('data-ru',data.ru).text(lang==='ru'?data.ru:data.name);
      dot.on('mouseover',function(event){
   d3.select(this).attr('r',8);tooltip.style.display='block';
-  tooltip.innerHTML='<strong style="color:'+data.color+'">'+data.name+'</strong><br><span style="font-size:11px;color:rgba(255,255,255,0.65)">'+data.info+'</span>';
+  tooltip.innerHTML='<strong style="color:'+data.color+'">'+(lang==='ru'?data.ru:data.name)+'</strong><br><span style="font-size:11px;color:rgba(255,255,255,0.65)">'+(lang==='ru'?data.infoRu:data.info)+'</span>';
   const rect=container.getBoundingClientRect();tooltip.style.left=(event.clientX-rect.left+12)+'px';tooltip.style.top=(event.clientY-rect.top-10)+'px';
 }).on('mousemove',function(event){
   const rect=container.getBoundingClientRect();tooltip.style.left=(event.clientX-rect.left+12)+'px';tooltip.style.top=(event.clientY-rect.top-10)+'px';
@@ -1014,18 +974,23 @@ document.addEventListener('DOMContentLoaded',initMap);
 
 <!-- COOKIE BANNER -->
 <div id="cookieBanner" style="position:fixed;bottom:0;left:0;right:0;background:rgba(11,31,58,0.97);backdrop-filter:blur(10px);padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;z-index:9999;border-top:1px solid rgba(255,255,255,0.08);font-family:'DM Sans',sans-serif;">
-  <p style="color:rgba(255,255,255,0.75);font-size:13px;margin:0;max-width:700px;line-height:1.6">
-    🍪 This site uses Google Analytics to understand visitor behavior. By continuing to browse, you agree to our use of cookies in accordance with <strong style="color:white">GDPR (EU) 2016/679</strong>.
-  </p>
+  <p style="color:rgba(255,255,255,0.75);font-size:13px;margin:0;max-width:700px;line-height:1.6" data-en="This site uses Google Analytics to see how many people visit it. It only starts if you accept." data-ru="Сайт использует Google Analytics, чтобы видеть посещаемость. Он включается только с вашего согласия.">This site uses Google Analytics to see how many people visit it. It only starts if you accept.</p>
   <div style="display:flex;gap:0.75rem;flex-shrink:0">
-    <button onclick="acceptCookies()" style="background:#2E7D5E;color:white;border:none;padding:8px 20px;border-radius:3px;font-size:13px;cursor:pointer;font-family:'DM Sans',sans-serif;">Accept</button>
-    <button onclick="declineCookies()" style="background:transparent;color:rgba(255,255,255,0.6);border:1px solid rgba(255,255,255,0.2);padding:8px 20px;border-radius:3px;font-size:13px;cursor:pointer;font-family:'DM Sans',sans-serif;">Decline</button>
+    <button onclick="acceptCookies()" style="background:#2E7D5E;color:white;border:none;padding:8px 20px;border-radius:3px;font-size:13px;cursor:pointer;font-family:'DM Sans',sans-serif;" data-en="Accept" data-ru="Принять">Accept</button>
+    <button onclick="declineCookies()" style="background:transparent;color:rgba(255,255,255,0.6);border:1px solid rgba(255,255,255,0.2);padding:8px 20px;border-radius:3px;font-size:13px;cursor:pointer;font-family:'DM Sans',sans-serif;" data-en="Decline" data-ru="Отклонить">Decline</button>
   </div>
 </div>
 <script>
-(function(){const consent=localStorage.getItem('cookieConsent');if(consent)document.getElementById('cookieBanner').style.display='none';})();
-function acceptCookies(){localStorage.setItem('cookieConsent','accepted');document.getElementById('cookieBanner').style.display='none';gtag('consent','update',{'analytics_storage':'granted'});}
-function declineCookies(){localStorage.setItem('cookieConsent','declined');document.getElementById('cookieBanner').style.display='none';gtag('consent','update',{'analytics_storage':'denied'});}
+function loadGA(){
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){dataLayer.push(arguments);};
+  gtag('js',new Date());gtag('config','G-Q64CTVL4KE');
+  const g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=G-Q64CTVL4KE';document.head.appendChild(g);
+}
+function hideCookies(){document.getElementById('cookieBanner').style.display='none';}
+(function(){let c=null;try{c=localStorage.getItem('cookieConsent');}catch(e){}if(c)hideCookies();if(c==='accepted')loadGA();})();
+function acceptCookies(){try{localStorage.setItem('cookieConsent','accepted');}catch(e){}hideCookies();loadGA();}
+function declineCookies(){try{localStorage.setItem('cookieConsent','declined');}catch(e){}hideCookies();}
 </script>
 </body>
 </html>
