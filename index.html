@@ -336,6 +336,11 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
 .lang-hover-flag .lang-flag-img{width:100%;height:100%;object-fit:cover;border-radius:3px}
 .lang-card-hover:hover .lang-default{opacity:0}
 .lang-card-hover:hover .lang-hover-flag{opacity:1}
+.exp-card.is-open .exp-logo-bg,.exp-card.is-open:hover .exp-logo-bg{opacity:0}
+/* project cards grow with their text, so the document button is always visible */
+.proj-card-flip{display:grid}
+.proj-card-flip .proj-front,.proj-card-flip .proj-back{grid-area:1/1;height:auto;min-height:200px}
+.proj-card-flip .proj-back{position:relative;overflow:visible}
 .role-list{margin-top:0.25rem}
 .role{position:relative;padding:0 0 1.1rem 1.4rem}
 .role::before{content:'';position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:50%;background:var(--mal)}
@@ -407,9 +412,7 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
     <h2 class="st" data-en="About Me" data-ru="Обо мне">About Me</h2>
     <div class="div"></div>
     <div class="about-text">
-      <p data-en="I am a Business Valuation Analyst at EY-Parthenon (Strategy and Transactions) in Astana. I joined the team as an intern in August 2026 and became a full-time analyst in November." data-ru="Я аналитик команды Business Valuation в EY-Parthenon (Strategy and Transactions) в Астане. Пришёл в команду стажёром в августе 2026 года, а в ноябре перешёл на полную ставку.">I am a Business Valuation Analyst at EY-Parthenon (Strategy and Transactions) in Astana. I joined the team as an intern in August 2026 and became a full-time analyst in November.</p>
-      <p data-en="My work is to find out what a company is worth. I have worked with the asset, income and market approaches on engagements in Central Asia: reviewing balance sheets, calculating the cost of capital, comparing companies through multiples and studying the industries they operate in. I also work directly with client management to collect and check the information behind a valuation." data-ru="Моя работа — определить, сколько стоит компания. На проектах в Центральной Азии я работал с затратным, доходным и сравнительным подходами: анализировал балансы, рассчитывал стоимость капитала, сравнивал компании по мультипликаторам и изучал их отрасли. Я также напрямую общаюсь с руководством клиентов, чтобы собрать и проверить данные для оценки.">My work is to find out what a company is worth. I have worked with the asset, income and market approaches on engagements in Central Asia: reviewing balance sheets, calculating the cost of capital, comparing companies through multiples and studying the industries they operate in. I also work directly with client management to collect and check the information behind a valuation.</p>
-      <p data-en="I hold a Master&#x27;s degree in International Economics &amp; Environment from Paris 1 Panthéon-Sorbonne and a Bachelor&#x27;s degree from the University of Cassino in Italy. I have also studied in Madrid and completed an internship in Lisbon with a US start-up. My academic research covered the effect of Brexit on trade and foreign direct investment in Kazakhstan." data-ru="Я окончил магистратуру «Международная экономика и окружающая среда» в Университете Париж 1 Пантеон-Сорбонна и бакалавриат Университета Кассино в Италии. Также учился в Мадриде и проходил стажировку в Лиссабоне в американском стартапе. Мои исследования посвящены влиянию Брексита на торговлю и прямым иностранным инвестициям в Казахстан.">I hold a Master&#x27;s degree in International Economics &amp; Environment from Paris 1 Panthéon-Sorbonne and a Bachelor&#x27;s degree from the University of Cassino in Italy. I have also studied in Madrid and completed an internship in Lisbon with a US start-up. My academic research covered the effect of Brexit on trade and foreign direct investment in Kazakhstan.</p>
+      <p data-en="Master&#x27;s in International Economics at Université Paris 1 Panthéon-Sorbonne (mention Très Bien) with experience in business valuation, financial analysis and econometric research. Currently a Business Valuation Analyst at EY-Parthenon in Strategy and Transactions, working on valuation engagements. Previously worked as a Financial Analyst Intern at NDB Technology, a Silicon Valley startup, and completed academic research on international trade and foreign direct investment. Fluent in English, Russian and Kazakh, with working proficiency in French." data-ru="Магистр международной экономики, Университет Париж 1 Пантеон-Сорбонна (mention Très Bien), с опытом в оценке бизнеса, финансовом анализе и эконометрических исследованиях. В настоящее время аналитик Business Valuation в EY-Parthenon, Strategy and Transactions, работает на проектах по оценке. Ранее был стажёром-финансовым аналитиком в NDB Technology, стартапе из Кремниевой долины, и выполнил академические работы по международной торговле и прямым иностранным инвестициям. Свободно владеет английским, русским и казахским, французский на рабочем уровне.">Master&#x27;s in International Economics at Université Paris 1 Panthéon-Sorbonne (mention Très Bien) with experience in business valuation, financial analysis and econometric research. Currently a Business Valuation Analyst at EY-Parthenon in Strategy and Transactions, working on valuation engagements. Previously worked as a Financial Analyst Intern at NDB Technology, a Silicon Valley startup, and completed academic research on international trade and foreign direct investment. Fluent in English, Russian and Kazakh, with working proficiency in French.</p>
     </div>
   </div>
 </section>
@@ -447,6 +450,7 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
     <p class="edu-uni-name" data-en="Université Paris 1 Panthéon-Sorbonne" data-ru="Университет Париж 1 Пантеон-Сорбонна">Université Paris 1 Panthéon-Sorbonne</p>
     <p class="edu-location" data-en="Paris, France" data-ru="Париж, Франция">Paris, France</p>
     <p class="edu-deg" data-en="MSc International Economics &amp; Environment" data-ru="Магистратура — Международная экономика и окружающая среда">MSc International Economics &amp; Environment</p>
+    <span class="edu-score">Mention Très Bien</span>
   </div>
   <div class="edu-docs"></div>
   <div class="edu-logo-wrap"><img src="sorbonne.jpg" class="edu-logo"></div>
@@ -489,6 +493,16 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
   <div class="edu-logo-wrap"><img src="sdu.jpg" class="edu-logo"></div>
 </div>
 
+
+<div class="edu-item">
+  <p class="edu-year">2009 – 2020</p>
+  <div class="edu-right">
+    <p class="edu-uni-name" data-en="School-Gymnasium №1, A.S. Pushkin" data-ru="Школа-гимназия №1 им. А.С. Пушкина">School-Gymnasium №1, A.S. Pushkin</p>
+    <p class="edu-location" data-en="Shymkent, Kazakhstan" data-ru="Шымкент, Казахстан">Shymkent, Kazakhstan</p>
+    <p class="edu-deg" data-en="Secondary Education" data-ru="Среднее образование">Secondary Education</p>
+  </div>
+  <div class="edu-logo-wrap"><img src="school.jpg" class="edu-logo"></div>
+</div>
     </div>
   </div>
 </section>
@@ -910,6 +924,7 @@ document.getElementById('pdfModal').addEventListener('click',function(e){if(e.ta
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closePdfModal();});
 function toggleExp(btn){
   const open=btn.parentElement.querySelector('.exp-details').classList.toggle('open');
+  btn.parentElement.classList.toggle('is-open',open);
   btn.dataset.en=open?'Hide ↑':'More details ↓';
   btn.dataset.ru=open?'Скрыть ↑':'Подробнее ↓';
   btn.textContent=btn.dataset[lang];
