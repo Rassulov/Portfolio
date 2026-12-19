@@ -341,13 +341,13 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
 .proj-card-flip{display:grid}
 .proj-card-flip .proj-front,.proj-card-flip .proj-back{grid-area:1/1;height:auto;min-height:200px}
 .proj-card-flip .proj-back{position:relative;overflow:visible}
+.hero-row{display:block;white-space:nowrap}
 .role-list{margin-top:0.25rem}
 .role{position:relative;padding:0 0 1.1rem 1.4rem}
 .role::before{content:'';position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:50%;background:var(--mal)}
 .role:not(:last-child)::after{content:'';position:absolute;left:4px;top:20px;bottom:-5px;width:1px;background:#bdb7ac}
 .role:last-child{padding-bottom:0}
 .role-title{font-size:15px;font-weight:500;color:var(--text)}
-.role-note{font-size:13.5px;color:#555;margin-top:4px;line-height:1.6}
 @media(max-width:960px){
   .hero-inner{grid-template-columns:1fr;gap:2rem}
   .hero-photo{max-width:420px;max-height:none;aspect-ratio:4/5}
@@ -393,7 +393,10 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
   <div class="hero-inner">
     <div>
       <h1 class="hero-name" data-en="Sanzhar Rassulov" data-ru="Санжар Расулов">Sanzhar Rassulov</h1>
-      <p class="hero-sub" data-en="Business Valuation Analyst at EY-Parthenon · MSc graduate of Paris 1 Panthéon-Sorbonne." data-ru="Аналитик Business Valuation в EY-Parthenon · Выпускник магистратуры Университета Париж 1 Пантеон-Сорбонна.">Business Valuation Analyst at EY-Parthenon · MSc graduate of Paris 1 Panthéon-Sorbonne.</p>
+      <p class="hero-sub">
+        <span class="hero-row" data-en="Business Valuation Analyst at EY-Parthenon" data-ru="Аналитик Business Valuation в EY-Parthenon">Business Valuation Analyst at EY-Parthenon</span>
+        <span class="hero-row" data-en="MSc graduate of Paris 1 Panthéon-Sorbonne" data-ru="Магистр, Париж 1 Пантеон-Сорбонна">MSc graduate of Paris 1 Panthéon-Sorbonne</span>
+      </p>
       <div class="hero-btns">
         <a href="#contact" class="btn-p" data-en="Get In Touch" data-ru="Связаться">Get In Touch</a>
       </div>
@@ -450,7 +453,9 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
     <p class="edu-uni-name" data-en="Université Paris 1 Panthéon-Sorbonne" data-ru="Университет Париж 1 Пантеон-Сорбонна">Université Paris 1 Panthéon-Sorbonne</p>
     <p class="edu-location" data-en="Paris, France" data-ru="Париж, Франция">Paris, France</p>
     <p class="edu-deg" data-en="MSc International Economics &amp; Environment" data-ru="Магистратура — Международная экономика и окружающая среда">MSc International Economics &amp; Environment</p>
-    <span class="edu-score">Mention Très Bien</span>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px">
+      <button class="doc-btn" onclick="openPdf('Attestation de réussite — Paris 1','Attestation_Paris1.pdf')" data-en="📄 Attestation de réussite" data-ru="📄 Attestation de réussite">📄 Attestation de réussite</button>
+    </div>
   </div>
   <div class="edu-docs"></div>
   <div class="edu-logo-wrap"><img src="sorbonne.jpg" class="edu-logo"></div>
@@ -500,6 +505,9 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
     <p class="edu-uni-name" data-en="School-Gymnasium №1, A.S. Pushkin" data-ru="Школа-гимназия №1 им. А.С. Пушкина">School-Gymnasium №1, A.S. Pushkin</p>
     <p class="edu-location" data-en="Shymkent, Kazakhstan" data-ru="Шымкент, Казахстан">Shymkent, Kazakhstan</p>
     <p class="edu-deg" data-en="Secondary Education" data-ru="Среднее образование">Secondary Education</p>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px">
+      <button class="doc-btn" onclick="openPdf('High School Diploma and Grades','Diploma_School.pdf')" data-en="🎓 Diploma &amp; Grades" data-ru="🎓 Аттестат и оценки">🎓 Diploma &amp; Grades</button>
+    </div>
   </div>
   <div class="edu-logo-wrap"><img src="school.jpg" class="edu-logo"></div>
 </div>
@@ -521,7 +529,6 @@ footer{background:var(--navy);padding:1.75rem;text-align:center;font-size:11.5px
       <div class="role">
         <h4 class="role-title" data-en="Business Valuation Analyst" data-ru="Аналитик отдела оценки бизнеса">Business Valuation Analyst</h4>
         <span class="exp-period" data-en="November 2026 – Present" data-ru="Ноябрь 2026 – настоящее время">November 2026 – Present</span>
-        <p class="role-note" data-en="Full-time position in the same team after the internship." data-ru="Постоянная позиция в той же команде после стажировки.">Full-time position in the same team after the internship.</p>
       </div>
       <div class="role">
         <h4 class="role-title" data-en="Business Valuation Intern" data-ru="Стажёр отдела оценки бизнеса">Business Valuation Intern</h4>
